@@ -7,6 +7,9 @@
 * **I've never been to an R unconf before, what will this be like?**
 * Take a look at last year's [writeup of rOpenSci Unconf](https://ropensci.org/blog/2018/06/05/unconf18/) to get a sense of what to expect at an unconf. You'll be surrounded by a ton of great people, who love #rstats. Could it get any better?
 
+* **Do I have to work on the same project the whole time?**
+* Nope! You can jump around, work on multiple things, and decide halfway through the day you're done and just want to talk to folks the rest of the day. And if you do want to work on a project all the way through, that's great too! Do what feels right for you.
+
 * **What can I do to prepare for this event?**
 * Take some time to read over folks' bios and do some research on who's attending. We encourage you to speak to mentors and ask thoughtful questions of fellow attendees - you don't always get this much R talent in one room. Think about the fact that people you meet at this event is nearly as important as what you do at this event. 
 
