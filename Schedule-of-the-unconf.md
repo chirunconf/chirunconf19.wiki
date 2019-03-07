@@ -1,23 +1,23 @@
 This is a tentative schedule (and we may get off schedule), but it will hopefully help you picture what we're planning to do at the unconf:
 
 # Friday, March 8 
-**7:00pm-9:00pm** Informal get-together at [Jolly Pumpkin](https://www.google.com/maps/place/Jolly+Pumpkin+Pizzeria+and+Brewery/@41.8004309,-87.5911089,17z/data=!3m1!4b1!4m5!3m4!1s0x880e2971fc165e1b:0x1f4b0420409dad07!8m2!3d41.8004309!4d-87.5889202) for folks coming in to town Friday night 
+* **7:00pm-9:00pm** Informal get-together at [Jolly Pumpkin](https://www.google.com/maps/place/Jolly+Pumpkin+Pizzeria+and+Brewery/@41.8004309,-87.5911089,17z/data=!3m1!4b1!4m5!3m4!1s0x880e2971fc165e1b:0x1f4b0420409dad07!8m2!3d41.8004309!4d-87.5889202) for folks coming in to town Friday night 
 
 # Saturday, March 9
-**9:00-9:30am** Arrive, grab food/coffee, mingle, get settled 
-**9:30-10:15am** Opening intros by organizers, overview of the day, icebreaker/participant intros 
-**10:15am-noon** Break up, move around, brainstorm ideas, join a project team 
-**noon** Lunch arrives, mingle, socialize 
-**12:30pm** (Optional) Quick demos/lightning talks (2 talks, 15 min each, on Git/package setup) by organizers 
-**rest of day** Work on projects 
-**3:00pm** Afternoon break 
-**5:00pm** Dinner arrives 
-**6:00pm** (Optional) Walk over to [UChicago Pub](https://www.google.com/maps/place/The+Pub/@41.7880136,-87.5977227,17z/data=!3m1!4b1!4m5!3m4!1s0x880e2916e23e1e1d:0xf3292c99a4ddf976!8m2!3d41.7880136!4d-87.595534), vacate space 
+* **9:00-9:30am** Arrive, grab food/coffee, mingle, get settled 
+* **9:30-10:15am** Opening intros by organizers, overview of the day, icebreaker/participant intros 
+* **10:15am-noon** Break up, move around, brainstorm ideas, join a project team 
+* **noon** Lunch arrives, mingle, socialize 
+* **12:30pm** (Optional) Quick demos/lightning talks (2 talks, 15 min each, on Git/package setup) by organizers 
+* **rest of day** Work on projects 
+* **3:00pm** Afternoon break 
+* **5:00pm** Dinner arrives 
+* **6:00pm** (Optional) Walk over to [UChicago Pub](https://www.google.com/maps/place/The+Pub/@41.7880136,-87.5977227,17z/data=!3m1!4b1!4m5!3m4!1s0x880e2916e23e1e1d:0xf3292c99a4ddf976!8m2!3d41.7880136!4d-87.595534), vacate space 
 
 # Sunday, March 10
-**9:00am** Breakfast available (try to arrive by 9:30am) 
-**noon** Lunch available 
-**12:30pm** (Optional if interest) Quick demos/lightning talks by mentors or participants (sign up at event!) 
-**3:30pm** Wrap up projects 
-**3:30pm-4:30pm** Report out on projects (show the README for your package or issues that have been closed), concluding remarks by organizers 
-**5pm** Vacate space
+* **9:00am** Breakfast available (try to arrive by 9:30am) 
+* **noon** Lunch available 
+* **12:30pm** (Optional if interest) Quick demos/lightning talks by mentors or participants (sign up at event!) 
+* **3:00-3:30pm** Wrap up projects 
+* **3:30pm-4:30pm** Report out on projects (show the README for your package or issues that have been closed), concluding remarks by organizers 
+* **5pm** Vacate space
