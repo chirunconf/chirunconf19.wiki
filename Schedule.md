@@ -4,7 +4,7 @@ This is a tentative schedule (and we may not follow it exactly), but it will hop
 * **7:00pm-9:00pm** Informal get-together at [Jolly Pumpkin](https://www.google.com/maps/place/Jolly+Pumpkin+Pizzeria+and+Brewery/@41.8004309,-87.5911089,17z/data=!3m1!4b1!4m5!3m4!1s0x880e2971fc165e1b:0x1f4b0420409dad07!8m2!3d41.8004309!4d-87.5889202) for folks coming in to town Friday night 
 
 # Saturday, March 9
-* **9:00-9:30am** Arrive at [Center for Spatial Data Science](https://www.google.com/maps/place/The+University+of+Chicago+Searle+Chemistry+Laboratory/@41.7905664,-87.6009638,15z/data=!4m2!3m1!1s0x0:0xf5622949c11aac2b?ved=2ahUKEwjRxLv8qfHgAhWHyIMKHYUTBtUQ_BIwCnoECAUQCA) (5735 S Ellis Ave, go in the door that says "Searle Chemical Laboratory"), grab food/coffee, mingle, get settled 
+* **9:00-9:30am** Arrive at [Center for Spatial Data Science](https://www.google.com/maps/place/The+University+of+Chicago+Searle+Chemistry+Laboratory/@41.7905664,-87.6009638,15z/data=!4m2!3m1!1s0x0:0xf5622949c11aac2b?ved=2ahUKEwjRxLv8qfHgAhWHyIMKHYUTBtUQ_BIwCnoECAUQCA) (5735 S Ellis Ave, go in the door that says "Searle Chemical Laboratory", one of us will be inside to greet you!), grab food/coffee, mingle, get settled 
 * **9:30-10:15am** Opening intros by organizers, overview of the day, icebreaker/participant intros 
 * **10:15am-noon** Break up, move around, brainstorm ideas, join a project team 
 * **noon** Lunch arrives, mingle, socialize 
