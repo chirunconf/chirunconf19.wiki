@@ -9,12 +9,14 @@ This is a tentative schedule (and we may not follow it exactly), but it will hop
 * **10:15am-noon** Break up, move around, brainstorm ideas, join a project team 
 * **noon** Lunch arrives, mingle, socialize 
 * **12:30pm** (Optional) Quick demos/lightning talks (2 talks, 15 min each, on Git/package setup) by organizers 
-* **rest of day** Work on projects 
+* **rest of day** Work on projects (and mingle, socialize)
 * **3:00pm** Afternoon break 
 * **5:00pm** Dinner arrives 
 * **6:00pm** (Optional) Walk over to [UChicago Pub](https://www.google.com/maps/place/The+Pub/@41.7880136,-87.5977227,17z/data=!3m1!4b1!4m5!3m4!1s0x880e2916e23e1e1d:0xf3292c99a4ddf976!8m2!3d41.7880136!4d-87.595534), vacate space 
 
 # Sunday, March 10
+This day is intended to be flexible project work time/social time. Do what feels right to you.
+
 * **9:00am** Breakfast available (try to arrive by 9:30am) 
 * **noon** Lunch available 
 * **12:30pm** (Optional if interest) Quick demos/lightning talks by mentors or participants (sign up at event!) 
